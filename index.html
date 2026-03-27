@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Components</title>
+  <style>
+    :root{--bg:#0d1118;--panel:#151b25;--panel2:#1c2431;--text:#f4f7fb;--muted:#aeb6c7;--line:rgba(255,255,255,.10);--accent:#7c8cff;--shadow:0 24px 60px rgba(0,0,0,.30)}
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--text);background:
+      radial-gradient(circle at 18% 18%, rgba(124,140,255,.16), transparent 18%),
+      radial-gradient(circle at 80% 18%, rgba(111,208,168,.10), transparent 16%),
+      linear-gradient(180deg, #0a0e15 0%, #101520 100%);padding:28px}
+    .wrap{width:min(100%,1200px);margin:0 auto}
+    .hero{text-align:center;padding:28px 0 24px;animation:fadeUp .9s ease both}
+    .eyebrow{display:inline-block;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#dfe5ff;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:18px}
+    h1{font-size:clamp(2.6rem,6vw,5rem);line-height:.92;letter-spacing:-.06em;margin-bottom:14px;font-weight:500}
+    .hero p{max-width:720px;margin:0 auto;color:var(--muted);line-height:1.7;font-size:1rem}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:28px}
+    .card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);overflow:hidden;transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
+    .card:hover{transform:translateY(-6px);border-color:rgba(124,140,255,.28);box-shadow:0 32px 72px rgba(0,0,0,.36)}
+    .visual{height:190px;position:relative}
+    .login{background:linear-gradient(135deg,#1a2140,#5e73ff)}
+    .pricing{background:linear-gradient(135deg,#153129,#4db48a)}
+    .checkout{background:linear-gradient(135deg,#d8e1f8,#9fb4ff)}
+    .product{background:linear-gradient(135deg,#eadfce,#c7ac8b)}
+    .visual::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.08), rgba(0,0,0,.14))}
+    .badge{position:absolute;top:16px;left:16px;z-index:1;padding:8px 12px;border-radius:999px;background:rgba(0,0,0,.26);border:1px solid rgba(255,255,255,.14);color:#fff;font-size:.76rem;font-weight:800;letter-spacing:.10em;text-transform:uppercase}
+    .content{padding:22px}
+    .content h2{font-size:1.45rem;margin-bottom:8px}
+    .content p{color:var(--muted);margin-bottom:18px;line-height:1.6}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:14px;background:#fff;color:#111827;font-weight:800;text-decoration:none;transition:transform .25s ease}
+    .btn:hover{transform:translateY(-2px)}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    @media (max-width:800px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <span class="eyebrow">UI Components Collection</span><br>
+      <span class="eyebrow">Page examples</span>
+      <h1>Four standalone pages designed for every modern website.</h1>
+      <p>Each page is separate, fully responsive, and created as an individual design concept. Use this main page to open the login, pricing, checkout and product page examples.</p>
+    </section>
+    <section class="grid">
+      <article class="card">
+        <div class="visual login"><span class="badge">Login Page</span></div>
+        <div class="content">
+          <h2>LOGIN PAGE</h2>
+          <p>Premium sign-in concept with stronger visual hierarchy, elegant layout, subtle animation, and hover effects.</p>
+          <a class="btn" href="login_page.html">Open Page</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="visual pricing"><span class="badge">Pricing Page</span></div>
+        <div class="content">
+          <h2>PRICING PAGE</h2>
+          <p>Professional pricing table concept built for SaaS and service businesses with a more polished conversion-focused feel.</p>
+          <a class="btn" href="pricing_page.html">Open Page</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="visual checkout"><span class="badge">Checkout Page</span></div>
+        <div class="content">
+          <h2>CHECKOUT PAGE</h2>
+          <p>Modern checkout concept with trust-driven layout, clear payment structure, and responsive product summary panel.</p>
+          <a class="btn" href="checkout_page.html">Open Page</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="visual product"><span class="badge">Product Page</span></div>
+        <div class="content">
+          <h2>PRODUCT PAGE</h2>
+          <p>High-end product card layout designed for e-commerce brands with hover effects and stronger shopping presentation.</p>
+          <a class="btn" href="product_page.html">Open Page</a>
+        </div>
+      </article>
+    </section>
+  </div>
+</body>
+</html>
